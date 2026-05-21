@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Modular Smart Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <!-- Display Screen -->
+        <div class="screen-container">
+            <div id="history-display" class="history-screen"></div>
+            <div id="main-display" class="main-screen">0</div>
+        </div>
+
+        <!-- Memory Buttons (For Closure Practice) -->
+        <div class="row memory-row">
+            <button class="btn memory-btn" data-action="mem-add">M+</button>
+            <button class="btn memory-btn" data-action="mem-recall">MR</button>
+            <button class="btn memory-btn" data-action="mem-clear">MC</button>
+        </div>
+
+        <!-- Standard Controls -->
+        <div class="row">
+            <button class="btn control-btn" data-action="clear">C</button>
+            <button class="btn toggle-btn" id="advanced-toggle">🔬 Scientific Mode</button>
+        </div>
+
+        <!-- Dynamic Content Container (For Advanced Feature Practice) -->
+        <div id="scientific-panel" class="row scientific-panel hidden"></div>
+
+        <!-- Number & Operator Pad -->
+        <div class="pad-grid">
+            <button class="btn num-btn" data-val="7">7</button>
+            <button class="btn num-btn" data-val="8">8</button>
+            <button class="btn num-btn" data-val="9">9</button>
+            <button class="btn op-btn" data-op="/">÷</button>
+
+            <button class="btn num-btn" data-val="4">4</button>
+            <button class="btn num-btn" data-val="5">5</button>
+            <button class="btn num-btn" data-val="6">6</button>
+            <button class="btn op-btn" data-op="*">×</button>
+
+            <button class="btn num-btn" data-val="1">1</button>
+            <button class="btn num-btn" data-val="2">2</button>
+            <button class="btn num-btn" data-val="3">3</button>
+            <button class="btn op-btn" data-op="-">-</button>
+
+            <button class="btn num-btn" data-val="0">0</button>
+            <button class="btn num-btn" data-val=".">.</button>
+            <button class="btn equals-btn" data-action="calculate">=</button>
+            <button class="btn op-btn" data-op="+">+</button>
+        </div>
+    </div>
+
+    <!-- Application Script Entry -->
+    <script type="module" src="./src/app.js"></script>
+</body>
+</html>
